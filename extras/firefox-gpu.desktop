@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Firefox (GPU)
+GenericName=Navegador web
+Comment=Firefox nativo de Termux por GPU (Zink -> Vulkan Xclipse 940)
+Exec=/usr/local/bin/firefox-gpu %u
+Icon=firefox-esr
+Terminal=false
+StartupNotify=false
+Categories=Network;WebBrowser;

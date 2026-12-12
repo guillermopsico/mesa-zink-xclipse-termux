@@ -1,0 +1,7 @@
+#!/bin/sh
+# Desde el escritorio XFCE del proot, lanza el Firefox NATIVO por GPU vía ssh local.
+# Instalar en /usr/local/bin/firefox-gpu (proot). Requiere sshd de Termux en :8022
+# y la key en /home/user/.ssh/id_ed25519_termux
+exec ssh -i /home/user/.ssh/id_ed25519_termux -p 8022 \
+  -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+  u0_a375@127.0.0.1 'bash -lc "DISPLAY=:0 /data/data/com.termux/files/home/bin/firefox-gpu"'

@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Firefox NATIVO de Termux por la GPU (Zink -> Vulkan Samsung Xclipse 940).
+# Instalar en ~/bin/firefox-gpu
+: "${DISPLAY:=:0}"; export DISPLAY
+exec "$HOME/.bin/zink" firefox "$@"
